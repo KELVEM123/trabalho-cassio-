@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta chasret="utf-8">
+    <title>Formulario de cadastro</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        form {
+            width: 400px;
+            border: 1px solid black;
+            border-radius: 6px;
+        }
+
+        form div {
+            margin: 12px;
+        }
+        
+        form label {
+            width: 100px;
+            display: inline-block;
+            text-align: right;
+            margin-right: 10px;
+        }
+
+        #divbotao {
+            text-align: right;
+        }
+    </style>
+    </head>
+    <body>
+        <h1>Formulario  de "Cadastro" em PHP</h1>
+        <form action="cadastrar.php">
+            <div>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome"  name="nome"/>
+            </div>
+                <label for="email">email:</label>
+                <input type="email" id="email" name="email"/>
+            <div>
+                <div>
+                 <label for="senha">Senha</label>
+                <input type="password" id="senha" name="senha"/>
+                </div>
+                <label for="cidade">Cidade:</label>
+                <input type="text" id="ciade" name="cidade"/>
+                  </div>
+                <div>
+                    <label for="nascimento">Data de Nascimento:</label>
+                    <input type="date" id="nascimento" name="nascimento"/>
+                </div>
+             <div>
+                <label for="estado">Estado</label>
+                <select id="estado" name="estado">
+
+                    <option value="Sao Paulo">Sao Paulo</option>
+                    <option value="Rio de Janeiro">Rio de Janeiro</option>
+                    <option value="bahia">Bahia</option>
+                    <option value="Amazonas">Amazonas</option>
+
+                </select>
+             </div>     
+             
+            <div id="divbotao">
+
+                 <button>Cadastrar</button>
+            </div>
+        </form>
+    </body>
+</html>
